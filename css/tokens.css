@@ -1,0 +1,281 @@
+/* Constance Flow — d-fusion landing tokens
+   Names match FlowColors (ink, muted, field, plate, accent, onAccent, onInk, wash, danger, shadow).
+   Apply a lamp with html[data-lamp='…'] and appearance with html[data-appearance='light'|'dark'].
+   Default: Periwinkle light. See HANDOFF.md for persistence and prefers-color-scheme.
+*/
+
+:root {
+  --flow-sans: "Nunito", "Segoe UI", system-ui, sans-serif;
+  --flow-settle: cubic-bezier(.16, 1, .3, 1);
+  --flow-wrap: min(1200px, calc(100% - 80px));
+  --flow-line: color-mix(in srgb, var(--flow-ink) 18%, transparent);
+  --flow-wash: #E4E7FF;
+  --flow-plate: #FFFBFF;
+  --flow-ink: #241C33;
+  --flow-muted: #514C66;
+  --flow-accent: #4F3DBF;
+  --flow-on-accent: #FFFFFF;
+  --flow-on-ink: #FFFBFF;
+  --flow-field: #B1BAFF;
+  --flow-danger: #9F1239;
+  --flow-shadow: 6px 10px 18px rgba(36,28,51,.14);
+  --flow-wash-light: #E4E7FF;
+  --flow-accent-light: #4F3DBF;
+  --flow-wash-dark: #16141F;
+  --flow-plate-dark: #262333;
+  --flow-ink-dark: #F6F3FF;
+  --flow-muted-dark: #C9C2DC;
+  --flow-accent-dark: #C4B8FF;
+  --flow-field-dark: #32303A;
+  --flow-on-accent-dark: #1A1433;
+  --flow-on-ink-dark: var(--flow-wash-dark);
+  --flow-danger-dark: #FFB4C0;
+  --flow-shadow-dark: 6px 10px 18px rgba(0,0,0,.45);
+  color-scheme: light;
+}
+
+html[data-lamp="periwinkle"] {
+  --flow-wash-light: #E4E7FF;
+  --flow-accent-light: #4F3DBF;
+  --flow-field-light: #B1BAFF;
+  --flow-plate-light: #FFFBFF;
+  --flow-ink-light: #241C33;
+  --flow-muted-light: #514C66;
+  --flow-on-accent-light: #FFFFFF;
+  --flow-on-ink-light: #FFFBFF;
+  --flow-danger-light: #9F1239;
+  --flow-shadow-light: 6px 10px 18px rgba(36,28,51,.14);
+  --flow-wash-dark: #16141F;
+  --flow-plate-dark: #262333;
+  --flow-ink-dark: #F6F3FF;
+  --flow-muted-dark: #C9C2DC;
+  --flow-accent-dark: #C4B8FF;
+  --flow-field-dark: #32303A;
+  --flow-on-accent-dark: #1A1433;
+  --flow-on-ink-dark: #16141F;
+  --flow-danger-dark: #FFB4C0;
+  --flow-shadow-dark: 6px 10px 18px rgba(0,0,0,.45);
+}
+
+html[data-lamp="violet"] {
+  --flow-wash-light: #E6DCF8;
+  --flow-accent-light: #6938C4;
+  --flow-field-light: #C7AEF3;
+  --flow-plate-light: #FFFBFF;
+  --flow-ink-light: #241C33;
+  --flow-muted-light: #514C66;
+  --flow-on-accent-light: #FFFFFF;
+  --flow-on-ink-light: #FFFBFF;
+  --flow-danger-light: #9F1239;
+  --flow-shadow-light: 6px 10px 18px rgba(36,28,51,.14);
+  --flow-wash-dark: #181322;
+  --flow-plate-dark: #282038;
+  --flow-ink-dark: #F6F3FF;
+  --flow-muted-dark: #C9C2DC;
+  --flow-accent-dark: #D0B8FF;
+  --flow-field-dark: #342F3D;
+  --flow-on-accent-dark: #1A1433;
+  --flow-on-ink-dark: #181322;
+  --flow-danger-dark: #FFB4C0;
+  --flow-shadow-dark: 6px 10px 18px rgba(0,0,0,.45);
+}
+
+html[data-lamp="peach"] {
+  --flow-wash-light: #FFE8CC;
+  --flow-accent-light: #B84E2A;
+  --flow-field-light: #FFD199;
+  --flow-plate-light: #FFFBFF;
+  --flow-ink-light: #241C33;
+  --flow-muted-light: #514C66;
+  --flow-on-accent-light: #FFFFFF;
+  --flow-on-ink-light: #FFFBFF;
+  --flow-danger-light: #9F1239;
+  --flow-shadow-light: 6px 10px 18px rgba(36,28,51,.14);
+  --flow-wash-dark: #241812;
+  --flow-plate-dark: #34241C;
+  --flow-ink-dark: #F6F3FF;
+  --flow-muted-dark: #C9C2DC;
+  --flow-accent-dark: #FFC49A;
+  --flow-field-dark: #3E342E;
+  --flow-on-accent-dark: #1A1433;
+  --flow-on-ink-dark: #241812;
+  --flow-danger-dark: #FFB4C0;
+  --flow-shadow-dark: 6px 10px 18px rgba(0,0,0,.45);
+}
+
+html[data-lamp="coral"] {
+  --flow-wash-light: #FFD8C8;
+  --flow-accent-light: #C2412D;
+  --flow-field-light: #FFB495;
+  --flow-plate-light: #FFFBFF;
+  --flow-ink-light: #241C33;
+  --flow-muted-light: #514C66;
+  --flow-on-accent-light: #FFFFFF;
+  --flow-on-ink-light: #FFFBFF;
+  --flow-danger-light: #9F1239;
+  --flow-shadow-light: 6px 10px 18px rgba(36,28,51,.14);
+  --flow-wash-dark: #261410;
+  --flow-plate-dark: #3A221C;
+  --flow-ink-dark: #F6F3FF;
+  --flow-muted-dark: #C9C2DC;
+  --flow-accent-dark: #FFB5A0;
+  --flow-field-dark: #40302D;
+  --flow-on-accent-dark: #1A1433;
+  --flow-on-ink-dark: #261410;
+  --flow-danger-dark: #FFB4C0;
+  --flow-shadow-dark: 6px 10px 18px rgba(0,0,0,.45);
+}
+
+html[data-lamp="lilac"] {
+  --flow-wash-light: #F3E8FA;
+  --flow-accent-light: #8A3EB0;
+  --flow-field-light: #DEBBF4;
+  --flow-plate-light: #FFFBFF;
+  --flow-ink-light: #241C33;
+  --flow-muted-light: #514C66;
+  --flow-on-accent-light: #FFFFFF;
+  --flow-on-ink-light: #FFFBFF;
+  --flow-danger-light: #9F1239;
+  --flow-shadow-light: 6px 10px 18px rgba(36,28,51,.14);
+  --flow-wash-dark: #1C1422;
+  --flow-plate-dark: #2C2236;
+  --flow-ink-dark: #F6F3FF;
+  --flow-muted-dark: #C9C2DC;
+  --flow-accent-dark: #E2C0FF;
+  --flow-field-dark: #37303D;
+  --flow-on-accent-dark: #1A1433;
+  --flow-on-ink-dark: #1C1422;
+  --flow-danger-dark: #FFB4C0;
+  --flow-shadow-dark: 6px 10px 18px rgba(0,0,0,.45);
+}
+
+html[data-lamp="pink"] {
+  --flow-wash-light: #FDE4EE;
+  --flow-accent-light: #BE2F6E;
+  --flow-field-light: #FDB1CF;
+  --flow-plate-light: #FFFBFF;
+  --flow-ink-light: #241C33;
+  --flow-muted-light: #514C66;
+  --flow-on-accent-light: #FFFFFF;
+  --flow-on-ink-light: #FFFBFF;
+  --flow-danger-light: #9F1239;
+  --flow-shadow-light: 6px 10px 18px rgba(36,28,51,.14);
+  --flow-wash-dark: #24141C;
+  --flow-plate-dark: #36202C;
+  --flow-ink-dark: #F6F3FF;
+  --flow-muted-dark: #C9C2DC;
+  --flow-accent-dark: #FFB3D0;
+  --flow-field-dark: #3E3037;
+  --flow-on-accent-dark: #1A1433;
+  --flow-on-ink-dark: #24141C;
+  --flow-danger-dark: #FFB4C0;
+  --flow-shadow-dark: 6px 10px 18px rgba(0,0,0,.45);
+}
+
+html[data-lamp="magenta"] {
+  --flow-wash-light: #F8D6EA;
+  --flow-accent-light: #A61E68;
+  --flow-field-light: #F5A6D4;
+  --flow-plate-light: #FFFBFF;
+  --flow-ink-light: #241C33;
+  --flow-muted-light: #514C66;
+  --flow-on-accent-light: #FFFFFF;
+  --flow-on-ink-light: #FFFBFF;
+  --flow-danger-light: #9F1239;
+  --flow-shadow-light: 6px 10px 18px rgba(36,28,51,.14);
+  --flow-wash-dark: #220F1C;
+  --flow-plate-dark: #341828;
+  --flow-ink-dark: #F6F3FF;
+  --flow-muted-dark: #C9C2DC;
+  --flow-accent-dark: #FFB0DC;
+  --flow-field-dark: #3D2C37;
+  --flow-on-accent-dark: #1A1433;
+  --flow-on-ink-dark: #220F1C;
+  --flow-danger-dark: #FFB4C0;
+  --flow-shadow-dark: 6px 10px 18px rgba(0,0,0,.45);
+}
+
+html[data-lamp="green"] {
+  --flow-wash-light: #DDF6EA;
+  --flow-accent-light: #0E7A56;
+  --flow-field-light: #B1EFD1;
+  --flow-plate-light: #FFFBFF;
+  --flow-ink-light: #241C33;
+  --flow-muted-light: #514C66;
+  --flow-on-accent-light: #FFFFFF;
+  --flow-on-ink-light: #FFFBFF;
+  --flow-danger-light: #9F1239;
+  --flow-shadow-light: 6px 10px 18px rgba(36,28,51,.14);
+  --flow-wash-dark: #0E1C16;
+  --flow-plate-dark: #1A2C24;
+  --flow-ink-dark: #F6F3FF;
+  --flow-muted-dark: #C9C2DC;
+  --flow-accent-dark: #8EEDC4;
+  --flow-field-dark: #2B3732;
+  --flow-on-accent-dark: #1A1433;
+  --flow-on-ink-dark: #0E1C16;
+  --flow-danger-dark: #FFB4C0;
+  --flow-shadow-dark: 6px 10px 18px rgba(0,0,0,.45);
+}
+
+/* Resolved tokens: light is the default. Dark appearance remaps the live tokens.
+   Week cards, plates, type and the page wash all read from the live --flow-* names,
+   so they re-colour with both the lamp and the appearance toggle.
+   The light/dark demo cards in #modes should pin to --flow-*-light / --flow-*-dark
+   so they stay a pair, even when the page itself is dark.
+   The privacy band always uses the lamp's dark wash (--flow-wash-dark, --flow-ink-dark, --flow-accent-dark).
+*/
+html[data-appearance="light"], :root {
+  --flow-wash: var(--flow-wash-light, #E4E7FF);
+  --flow-plate: var(--flow-plate-light, #FFFBFF);
+  --flow-ink: var(--flow-ink-light, #241C33);
+  --flow-muted: var(--flow-muted-light, #514C66);
+  --flow-accent: var(--flow-accent-light, #4F3DBF);
+  --flow-on-accent: var(--flow-on-accent-light, #FFFFFF);
+  --flow-on-ink: var(--flow-on-ink-light, #FFFBFF);
+  --flow-field: var(--flow-field-light, #B1BAFF);
+  --flow-danger: var(--flow-danger-light, #9F1239);
+  --flow-shadow: var(--flow-shadow-light, 6px 10px 18px rgba(36,28,51,.14));
+  color-scheme: light;
+}
+
+html[data-appearance="dark"] {
+  --flow-wash: var(--flow-wash-dark);
+  --flow-plate: var(--flow-plate-dark);
+  --flow-ink: var(--flow-ink-dark);
+  --flow-muted: var(--flow-muted-dark);
+  --flow-accent: var(--flow-accent-dark);
+  --flow-on-accent: var(--flow-on-accent-dark);
+  --flow-on-ink: var(--flow-on-ink-dark);
+  --flow-field: var(--flow-field-dark);
+  --flow-danger: var(--flow-danger-dark);
+  --flow-shadow: var(--flow-shadow-dark);
+  color-scheme: dark;
+}
+
+/* Aliases without the --flow- prefix, matching the approved reference page. */
+:root, html[data-lamp], html[data-appearance] {
+  --wash: var(--flow-wash);
+  --plate: var(--flow-plate);
+  --ink: var(--flow-ink);
+  --muted: var(--flow-muted);
+  --accent: var(--flow-accent);
+  --on-accent: var(--flow-on-accent);
+  --on-ink: var(--flow-on-ink);
+  --field: var(--flow-field);
+  --danger: var(--flow-danger);
+  --shadow: var(--flow-shadow);
+  --line: var(--flow-line);
+  --sans: var(--flow-sans);
+  --settle: var(--flow-settle);
+  --wrap: var(--flow-wrap);
+  --wash-light: var(--flow-wash-light, #E4E7FF);
+  --accent-light: var(--flow-accent-light, #4F3DBF);
+  --dwash: var(--flow-wash-dark, #16141F);
+  --dplate: var(--flow-plate-dark, #262333);
+  --dink: var(--flow-ink-dark, #F6F3FF);
+  --dmuted: var(--flow-muted-dark, #C9C2DC);
+  --daccent: var(--flow-accent-dark, #C4B8FF);
+  --dfield: var(--flow-field-dark, #32303A);
+}
+
