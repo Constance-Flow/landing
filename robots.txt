@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andrzj.github.io/constance-flow-landing/sitemap.xml
