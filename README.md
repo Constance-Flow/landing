@@ -12,10 +12,10 @@ Serve the repo root under the GitHub Pages subpath so relative assets resolve th
 python3 -m http.server 8080 --directory .
 ```
 
-Then open [http://localhost:8080/constance-flow-landing/](http://localhost:8080/constance-flow-landing/) — mount the folder at that path with a reverse proxy, or use:
+Then open [http://localhost:8080/landing/](http://localhost:8080/landing/) — mount the folder at that path with a reverse proxy, or use:
 
 ```bash
-mkdir -p /tmp/cf-site/constance-flow-landing && rsync -a ./ /tmp/cf-site/constance-flow-landing/ && python3 -m http.server 8080 --directory /tmp/cf-site
+mkdir -p /tmp/cf-site/landing && rsync -a ./ /tmp/cf-site/landing/ && python3 -m http.server 8080 --directory /tmp/cf-site
 ```
 
 ## Changing copy
@@ -32,4 +32,4 @@ All approved marketing copy lives in `index.html` (and `privacy.html` for the po
 
 `.github/workflows/pages.yml` deploys the static files from `main` to GitHub Pages when Pages is enabled on the repository.
 
-Public URL (canonical): `https://andrzj.github.io/constance-flow-landing/`
+Public URL (canonical): `https://constance-flow.github.io/landing/`
